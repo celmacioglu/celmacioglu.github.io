@@ -38,11 +38,11 @@ export const menuLinks: { path: string; title: string }[] = [
 		title: "About",
 	},
 	{
-		path: "/posts/",
+		path: "/#travel",
 		title: "Travel",
 	},
 	{
-		path: "/notes/",
+		path: "/#writing-heading",
 		title: "Notes",
 	},
 ];
