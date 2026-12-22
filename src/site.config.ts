@@ -38,7 +38,7 @@ export const menuLinks: { path: string; title: string }[] = [
 		title: "Travel",
 	},
 	{
-		path: "/#writing-heading",
+		path: "/#notes",
 		title: "Notes",
 	},
 ];
