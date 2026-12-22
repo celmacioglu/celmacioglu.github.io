@@ -1,5 +1,7 @@
 ## Organization
 
+[Directed Reading Program in Math at Stony Brook](https://sites.google.com/stonybrook.edu/drp)
+
 [Student Seminar on ∞-Categories](/fall-categories.html) - Fall ’25
 
 [Student Seminar on Symplectic Topology](https://franktzheng.github.io/seminar-f25/) - Fall ’25
