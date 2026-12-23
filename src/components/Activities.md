@@ -22,7 +22,7 @@ MAT 118 - Mathematical Thinking - Summer ’26
 
 ## Organization
 
-[Directed Reading Program in Math at Stony Brook](https://sites.google.com/stonybrook.edu/drp) - Spring 2027
+[Directed Reading Program at Stony Brook](https://sites.google.com/stonybrook.edu/drp) - Spring 2027
 
 [Student Seminar on ∞-Categories](/fall-categories.html) - Fall ’25
 

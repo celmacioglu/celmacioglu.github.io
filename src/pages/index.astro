@@ -30,7 +30,7 @@ import { Content as Activities } from "@/components/Activities.md";
   .bio-layout { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .portrait { width: min(100%, 13.5rem); }
 }
-.section-layout { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.section-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; align-items: start; }
 .activities :global(h2) { font-size: 1.25rem; font-weight: 700; margin: 3rem 0 1rem; }
 .activities :global(h2:first-child) { margin-top: 0; }
 #travel-heading { font-size: 1.25rem; font-weight: 700; margin: 0 0 1rem; }
