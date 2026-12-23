@@ -34,7 +34,7 @@ MAT 118 - Mathematical Thinking - Summer ’26
 
 ## Notes
 
-Over the years, I have found that typing my notes helps me review material from certain courses. I like to present ideas in my own way, so any mistakes are mine. These notes are not meant for teaching—use them at your own risk.
+Over the years, I have found that writing up my notes helps me better understand and revisit the material I have learned. These notes reflect my own way of presenting the subject matter and are not intended as teaching resources. Any mistakes are my own, so use them at your own risk.
 
 [Algebraic Topology](/Algebraic_Topology_Notes_%2817%29.pdf)
 
