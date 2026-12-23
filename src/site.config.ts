@@ -27,21 +27,8 @@ export const siteConfig: SiteConfig = {
 	},
 };
 
-// Used to generate links in both the Header & Footer.
-export const menuLinks: { path: string; title: string }[] = [
-	{
-		path: "/",
-		title: "Home",
-	},
-	{
-		path: "/#travel",
-		title: "Travel",
-	},
-	{
-		path: "/#notes",
-		title: "Notes",
-	},
-];
+// No section navigation: the academic sections are listed on the homepage.
+export const menuLinks: { path: string; title: string }[] = [];
 
 // https://expressive-code.com/reference/configuration/
 export const expressiveCodeOptions: AstroExpressiveCodeOptions = {
