@@ -4,7 +4,7 @@
 
 MAT 118 - Mathematical Thinking - Summer ’26
 
-[MAT 315/526 - Advanced Linear Algebra](https://www.jojhelfer.com/math310-2025fall/#sch) - Fall ‘25
+[MAT 315/526 - Advanced Linear Algebra](https://www.jojhelfer.com/math310-2025fall/#sch) - Fall ’25
 
 [MAT 211 - Introduction to Linear Algebra](/mat-211.html) - Summer ’25
 
@@ -13,16 +13,16 @@ MAT 118 - Mathematical Thinking - Summer ’26
 <details class="my-3">
   <summary class="cursor-pointer underline underline-offset-2">Directed Reading Projects</summary>
   <ul class="ml-8 mt-2 list-disc space-y-1">
-    <li>Category Theory - Spring 2025</li>
-    <li>Introduction to Symplectic Topology - Spring 2026</li>
     <li>Category Theory in Geometry and Topology - Spring 2027</li>
     <li>Classification of Closed Connected Surfaces - Spring 2027</li>
+    <li>Introduction to Symplectic Topology - Spring 2026</li>
+    <li>Category Theory - Spring 2025</li>
   </ul>
 </details>
 
 <h2 class="title" id="organization" data-no-autolink="true">Organization</h2>
 
-[Directed Reading Program at Stony Brook](https://sites.google.com/stonybrook.edu/drp) - Spring 2027
+[Directed Reading Program at Stony Brook](https://sites.google.com/stonybrook.edu/drp) - Spring ’27
 
 [Student Seminar on ∞-Categories](/fall-categories.html) - Fall ’25
 
