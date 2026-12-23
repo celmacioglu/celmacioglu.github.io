@@ -1,22 +1,24 @@
 <h2 class="title" id="teaching" data-no-autolink="true">Teaching</h2>
 
-[MAT 320 – Introduction to Analysis](https://www.math.stonybrook.edu/~claude/320/index.html) – Fall ’26
+[MAT 320 – Introduction to Analysis](https://www.math.stonybrook.edu/~claude/320/index.html) – Fall ’26 (TA)
 
-MAT 118 - Mathematical Thinking - Summer ’26
+MAT 118 - Mathematical Thinking - Summer ’26 (Lecturer)
 
-[MAT 315/526 - Advanced Linear Algebra](https://www.jojhelfer.com/math310-2025fall/#sch) - Fall ’25
+[MAT 315/526 - Advanced Linear Algebra](https://www.jojhelfer.com/math310-2025fall/#sch) - Fall ’25 (TA)
 
-[MAT 211 - Introduction to Linear Algebra](/mat-211.html) - Summer ’25
+[MAT 211 - Introduction to Linear Algebra](/mat-211.html) - Summer ’25 (Lecturer)
 
-[MAT 315/526 - Advanced Linear Algebra](https://www.math.stonybrook.edu/~kamenova/homepage_files/MAT315s25.html) - Spring ’25
+[MAT 315/526 - Advanced Linear Algebra](https://www.math.stonybrook.edu/~kamenova/homepage_files/MAT315s25.html) - Spring ’25 (TA)
+
+[MAT 126 - Calculus B](https://math.stonybrook.edu/MAT126) - Fall ’24 (TA)
 
 <details class="my-3">
   <summary class="cursor-pointer underline underline-offset-2">Directed Reading Projects</summary>
   <ul class="ml-8 mt-2 list-disc space-y-1">
-    <li>Category Theory in Geometry and Topology - Spring 2027</li>
-    <li>Classification of Closed Connected Surfaces - Spring 2027</li>
-    <li>Introduction to Symplectic Topology - Spring 2026</li>
-    <li>Category Theory - Spring 2025</li>
+    <li>Category Theory in Geometry and Topology - Spring ’27</li>
+    <li>Classification of Closed Connected Surfaces - Spring ’27</li>
+    <li>Introduction to Symplectic Topology - Spring ’26</li>
+    <li>Category Theory - Spring ’25</li>
   </ul>
 </details>
 
