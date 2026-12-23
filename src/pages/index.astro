@@ -14,12 +14,14 @@ import { Content as Activities } from "@/components/Activities.md";
 <img class="portrait" src="/portrait.jpeg" alt="Portrait of Ceyhun Elmacioglu" width="1309" height="1636" decoding="async" />
 </div>
 </section>
-<section id="travel" class="mb-16" aria-labelledby="travel-heading">
+<div class="section-layout">
+<div class="activities"><Activities /></div>
+<section id="travel" aria-labelledby="travel-heading">
 <h2 id="travel-heading" class="title mb-4 text-xl">Travel</h2>
 <p class="my-3 leading-relaxed"><a class="underline underline-offset-2" href="https://scgp.stonybrook.edu/archives/47253">Interactions between quantum and homotopical geometry</a> – Simons Center, November 2026</p>
 <p class="my-3 leading-relaxed"><a class="underline underline-offset-2" href="https://cmsa.fas.harvard.edu/event/lftworkshop/">Lagrangian Floer Theory and Applications Workshop</a> – Harvard, September 2026</p>
 </section>
-<div class="activities"><Activities /></div>
+</div>
 </PageLayout>
 <style>
 .bio-layout { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 2rem; align-items: end; }
@@ -28,7 +30,13 @@ import { Content as Activities } from "@/components/Activities.md";
   .bio-layout { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .portrait { width: min(100%, 13.5rem); }
 }
+.section-layout { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 .activities :global(h2) { font-size: 1.25rem; font-weight: 700; margin: 3rem 0 1rem; }
+.activities :global(h2:first-child) { margin-top: 0; }
+#travel-heading { font-size: 1.25rem; font-weight: 700; margin: 0 0 1rem; }
+@media (max-width: 767px) {
+  .section-layout { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
+}
 .activities :global(p) { margin: 0.75rem 0; line-height: 1.6; }
 .activities :global(a) { text-decoration: underline; text-underline-offset: 0.2em; }
 </style>
