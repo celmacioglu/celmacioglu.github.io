@@ -25,10 +25,10 @@ MAT 118 - Mathematical Thinking - Summer ’26
 <details class="my-3">
   <summary class="cursor-pointer underline underline-offset-2">Directed Reading Projects</summary>
   <ul class="ml-8 mt-2 list-disc space-y-1">
-    <li>Category Theory</li>
-    <li>Introduction to Symplectic Topology</li>
-    <li>Category Theory in Geometry and Topology</li>
-    <li>Classification of Closed Connected Surfaces</li>
+    <li>Category Theory - Spring 2025</li>
+    <li>Introduction to Symplectic Topology - Spring 2026</li>
+    <li>Category Theory in Geometry and Topology - Spring 2027</li>
+    <li>Classification of Closed Connected Surfaces - Spring 2027</li>
   </ul>
 </details>
 
