@@ -22,6 +22,16 @@ MAT 118 - Mathematical Thinking - Summer ’26
 
 [MAT 315/526 - Advanced Linear Algebra](https://www.math.stonybrook.edu/~kamenova/homepage_files/MAT315s25.html) - Spring ’25
 
+<details class="my-3">
+  <summary class="cursor-pointer underline underline-offset-2">Directed Reading Projects</summary>
+  <ul class="ml-8 mt-2 list-disc space-y-1">
+    <li>Category Theory</li>
+    <li>Introduction to Symplectic Topology</li>
+    <li>Category Theory in Geometry and Topology</li>
+    <li>Classification of Closed Connected Surfaces</li>
+  </ul>
+</details>
+
 ## Notes
 
 Over the years, I have found that typing my notes helps me review material from certain courses. I like to present ideas in my own way, so any mistakes are mine. These notes are not meant for teaching—use them at your own risk.
