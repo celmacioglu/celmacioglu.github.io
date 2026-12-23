@@ -36,6 +36,8 @@ MAT 118 - Mathematical Thinking - Summer ’26
 
 Over the years, I have found that writing up my notes helps me better understand and revisit the material I have learned. These notes reflect my own way of presenting the subject matter and are not intended as teaching resources. Any mistakes are my own, so use them at your own risk.
 
+[Differential Topology](/Differential_Topology_Notes.pdf) (incomplete)
+
 [Algebraic Topology](/Algebraic_Topology_Notes_%2817%29.pdf)
 
 [Banach Algebras and Spectral Theory](/Functional_Analysis.pdf)
