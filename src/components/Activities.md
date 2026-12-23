@@ -2,7 +2,7 @@
 
 [MAT 320 – Introduction to Analysis](https://www.math.stonybrook.edu/~claude/320/index.html) – Fall ’26 (TA)
 
-MAT 118 - Mathematical Thinking - Summer ’26 (Lecturer)
+[MAT 118 - Mathematical Thinking](https://www.math.stonybrook.edu/MAT118) - Summer ’26 (Lecturer)
 
 [MAT 315/526 - Advanced Linear Algebra](https://www.jojhelfer.com/math310-2025fall/#sch) - Fall ’25 (TA)
 
