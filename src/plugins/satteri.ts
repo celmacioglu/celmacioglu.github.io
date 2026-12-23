@@ -10,6 +10,7 @@ export function satteriAutolinkHeadingsPlugin(): HastPluginDefinition {
 			filter: ["h1", "h2", "h3", "h4", "h5", "h6"],
 			visit(node) {
 				const id = node.properties?.id;
+				if (node.properties?.dataNoAutolink || node.properties?.["data-no-autolink"]) return;
 				if (typeof id !== "string" || !id) return;
 				return {
 					...node,

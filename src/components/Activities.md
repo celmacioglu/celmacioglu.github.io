@@ -1,4 +1,4 @@
-## Teaching
+<h2 class="title" id="teaching" data-no-autolink="true">Teaching</h2>
 
 [MAT 320 – Introduction to Analysis](https://www.math.stonybrook.edu/~claude/320/index.html) – Fall ’26
 
@@ -20,7 +20,7 @@ MAT 118 - Mathematical Thinking - Summer ’26
   </ul>
 </details>
 
-## Organization
+<h2 class="title" id="organization" data-no-autolink="true">Organization</h2>
 
 [Directed Reading Program at Stony Brook](https://sites.google.com/stonybrook.edu/drp) - Spring 2027
 
@@ -32,7 +32,7 @@ MAT 118 - Mathematical Thinking - Summer ’26
 
 [Student Seminar on Symplectic Topology](https://franktzheng.github.io/seminar-s25/) - Spring ’25
 
-## Notes
+<h2 class="title" id="notes" data-no-autolink="true">Notes</h2>
 
 Over the years, I have found that writing up my notes helps me better understand and revisit the material I have learned. These notes reflect my own way of presenting the subject matter and are not intended as teaching resources. Any mistakes are my own, so use them at your own risk.
 
